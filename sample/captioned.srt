@@ -1,0 +1,16 @@
+1
+00:00:00,200 --> 00:00:02,400
+Hey everyone, welcome back to the channel.
+
+2
+00:00:02,600 --> 00:00:04,800
+Today we're building a captioned vertical video — no fancy tools, just FFmpeg.
+
+3
+00:00:05,000 --> 00:00:07,000
+The captions are burned straight into the pixels,
+so they can't be turned off.
+
+4
+00:00:07,200 --> 00:00:08,800
+That's it — see you in the next one!

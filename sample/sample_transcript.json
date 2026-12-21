@@ -1,0 +1,8 @@
+{
+  "captions": [
+    {"start": 0.2, "end": 2.4, "text": "Hey everyone, welcome back to the channel."},
+    {"start": 2.6, "end": 4.8, "text": "Today we're building a captioned vertical video — no fancy tools, just FFmpeg."},
+    {"start": "00:05,000", "end": "00:07,000", "text": "The captions are burned straight into the pixels,\nso they can't be turned off."},
+    {"start": "00:07,200", "end": 8.8, "text": "That's it — see you in the next one!"}
+  ]
+}
